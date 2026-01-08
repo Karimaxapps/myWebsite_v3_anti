@@ -1,0 +1,24 @@
+
+> app@0.1.0 build
+> next build
+
+▲ Next.js 16.1.1 (Turbopack)
+- Environments: .env
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.8s
+  Running TypeScript ...
+Failed to compile.
+
+./src/app/adminaccess/page.tsx:8:10
+Type error: Module '"@prisma/client"' has no exported member 'Post'.
+
+[0m [90m  6 |[39m [36mimport[39m { redirect } [36mfrom[39m [32m"next/navigation"[39m[33m;[39m
+ [90m  7 |[39m [36mimport[39m { format } [36mfrom[39m [32m"date-fns"[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m { [33mPost[39m } [36mfrom[39m [32m"@prisma/client"[39m[33m;[39m
+ [90m    |[39m          [31m[1m^[22m[39m
+ [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mconst[39m revalidate [33m=[39m [35m0[39m[33m;[39m [90m// Dynamic[39m
+ [90m 11 |[39m[0m
+Next.js build worker exited with code: 1 and signal: null

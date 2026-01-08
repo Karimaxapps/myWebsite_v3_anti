@@ -1,0 +1,26 @@
+
+> app@0.1.0 build
+> next build
+
+▲ Next.js 16.1.1 (Turbopack)
+- Environments: .env
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./src/app/adminaccess/page.tsx:9:8
+Parsing ecmascript source code failed
+[0m [90m  7 |[39m     {
+ [90m  8 |[39m         posts[33m.[39mmap((post[33m:[39m [33mPost[39m) [33m=>[39m (
+[31m[1m>[22m[39m[90m  9 |[39m [36mimport[39m { [33mButton[39m } [36mfrom[39m [32m"@/components/ui/Button"[39m[33m;[39m
+ [90m    |[39m        [31m[1m^[22m[39m
+ [90m 10 |[39m         [36mimport[39m [33mLink[39m [36mfrom[39m [32m"next/link"[39m[33m;[39m
+ [90m 11 |[39m         [36mimport[39m { [33mPlus[39m[33m,[39m [33mEdit[39m[33m,[39m [33mTrash2[39m[33m,[39m [33mLogOut[39m[33m,[39m [33mFileText[39m } [36mfrom[39m [32m"lucide-react"[39m[33m;[39m
+ [90m 12 |[39m         [36mimport[39m { logoutAdmin } [36mfrom[39m [32m"@/lib/auth"[39m[33m;[39m[0m
+
+Import is not allowed here
+
+
+    at <unknown> (./src/app/adminaccess/page.tsx:9:8)

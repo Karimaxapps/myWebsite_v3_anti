@@ -1,0 +1,24 @@
+
+> app@0.1.0 build
+> next build
+
+▲ Next.js 16.1.1 (Turbopack)
+- Environments: .env
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.1s
+  Running TypeScript ...
+Failed to compile.
+
+./src/app/adminaccess/page.tsx:64:45
+Type error: Parameter 'post' implicitly has an 'any' type.
+
+[0m [90m 62 |[39m                             [33m<[39m[33m/[39m[33mthead[39m[33m>[39m
+ [90m 63 |[39m                             [33m<[39m[33mtbody[39m className[33m=[39m[32m"[&_tr:last-child]:border-0"[39m[33m>[39m
+[31m[1m>[22m[39m[90m 64 |[39m                                 {posts[33m.[39mmap((post) [33m=>[39m (
+ [90m    |[39m                                             [31m[1m^[22m[39m
+ [90m 65 |[39m                                     [33m<[39m[33mtr[39m key[33m=[39m{post[33m.[39mid} className[33m=[39m[32m"border-b transition-colors hover:bg-muted/50"[39m[33m>[39m
+ [90m 66 |[39m                                         [33m<[39m[33mtd[39m className[33m=[39m[32m"p-4 align-middle font-medium"[39m[33m>[39m
+ [90m 67 |[39m                                             [33m<[39m[33mLink[39m href[33m=[39m{[32m`/adminaccess/articles/${post.id}/edit`[39m} className[33m=[39m[32m"hover:underline"[39m[33m>[39m[0m
+Next.js build worker exited with code: 1 and signal: null
